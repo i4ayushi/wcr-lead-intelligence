@@ -4,6 +4,9 @@ Run:  streamlit run app.py
 import io
 import pandas as pd
 import streamlit as st
+import importlib
+import lead_engine as _engine
+importlib.reload(_engine)  # after a redeploy, never keep a stale cached copy of the engine in memory
 from lead_engine import process, verify, FIELDS
 from app_loader import load
 
