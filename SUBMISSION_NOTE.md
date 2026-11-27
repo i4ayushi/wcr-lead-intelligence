@@ -1,4 +1,7 @@
 # WCR Lead Intelligence – Submission Note
+
+> **v2 update (Final Practical Assessment):** timeline scoring, conflict/dependency handling and evidence validation were corrected. See `CHANGES.md` for the current scoring rules (they replace the v1 points listed below), run `python -m pytest -v` for the 22 automated tests, and `python demo_before_after.py` for before/after output.
+
 Ayushi Thakur
 
 All 24 leads in `Lead_Data` were processed by the application from the original workbook, which is only read and never modified. Results are in `WCR_Processed_Results.xlsx`, which has four sheets: All_Leads_Results, Priority_List, Duplicates_Conflicts and Scoring_Rules. The same data is also in `WCR_Processed_Results.csv`.

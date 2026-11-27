@@ -1,5 +1,8 @@
 # WCR Lead Intelligence – AI Internship Practical
 
+> **v2 update (Final Practical Assessment):** timeline scoring, conflict/dependency handling and evidence validation were corrected. See `CHANGES.md` for the current scoring rules (they replace the v1 points listed below), run `python -m pytest -v` for the 22 automated tests, and `python demo_before_after.py` for before/after output.
+
+
 Small Streamlit tool that reads the `Lead_Data` sheet and turns messy sales remarks into structured, explainable sales intelligence.
 
 ## Run
